@@ -21,7 +21,6 @@ A friend (Natsumi) needs her new home connected to the cable TV network. The tas
 | Bedroom PC | Home Wireless Router | Copper straight-through | FastEthernet0 → GigabitEthernet 2 |
 | Laptop | Home Wireless Router | Wi-Fi (2.4 GHz) | SSID `MyHome` |
 
-![Topology](screenshots/01-topology.png)
 
 ## Configuration summary
 
@@ -50,7 +49,6 @@ A friend (Natsumi) needs her new home connected to the cable TV network. The tas
    - Office PC `FastEthernet0` → Router `GigabitEthernet 1`
    - Bedroom PC `FastEthernet0` → Router `GigabitEthernet 2`
 
-![Cabling complete](screenshots/02-cabling.png)
 
 ### Part 2: Configure the wireless router
 
@@ -68,7 +66,6 @@ A friend (Natsumi) needs her new home connected to the cable TV network. The tas
 2. Change *Network Name (SSID)* to `MyHome` → **Save Settings**.
 3. **Wireless → Wireless Security** → 2.4 GHz **WPA2 Personal** → enter a passphrase → **Save Settings**.
 
-![Router wireless settings](screenshots/03-router-wireless.png)
 
 > Every page of the router GUI must be saved separately.
 
@@ -78,8 +75,6 @@ A friend (Natsumi) needs her new home connected to the cable TV network. The tas
 2. **Office PC:** open `skillsforall.srv` in the Web Browser.
 3. **Bedroom PC:** IP Configuration → **DHCP**, confirm IP starts with `192`, then open `skillsforall.srv`.
 
-![Laptop connected](screenshots/04-laptop-connected.png)
-![Web page loads](screenshots/05-connectivity-test.png)
 
 ---
 
@@ -112,20 +107,6 @@ A friend (Natsumi) needs her new home connected to the cable TV network. The tas
 - The default gateway is the device that provides access to outside networks
 - Basic wireless security: change default credentials, use WPA2 with a passphrase
 - Verifying connectivity from wired and wireless clients
-
-## Files
-
-```
-.
-├── README.md
-├── wireless-router-lab.pkt      # Packet Tracer file
-└── screenshots/
-    ├── 01-topology.png
-    ├── 02-cabling.png
-    ├── 03-router-wireless.png
-    ├── 04-laptop-connected.png
-    └── 05-connectivity-test.png
-```
 
 ## Source
 
